@@ -14,11 +14,25 @@ To write a Python program that defines a function which accepts two values and r
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="316" height="166" alt="Screenshot 2026-12-10 104147" src="https://github.com/user-attachments/assets/4dffea6d-2b04-4530-9290-4b83cee073db" />
+```python
+def result(a, b):
+    mod = a % b
+    print("Modulo:", mod)
+    return mod
 
+
+num1 = int(input("Enter first integer: "))
+num2 = int(input("Enter second integer: "))
+result(num1, num2)
+```
 
 ## Output
-<img width="254" height="120" alt="Screenshot 2026-12-10 104155" src="https://github.com/user-attachments/assets/a00152cf-a00b-42da-888c-8ba9513356ab" />
+
+```text
+Enter first integer: 17
+Enter second integer: 5
+Modulo: 2
+```
 
 ## Result
-Thus, the Python program to define a function that computes the modulo of two values using the % operator was written and executed successfully, and the output was verified.
+The program defines the `result` function and computes the remainder using the modulo operator `%`.

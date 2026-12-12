@@ -30,13 +30,30 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="570" height="253" alt="Screenshot 2026-12-10 104828" src="https://github.com/user-attachments/assets/a69e105b-1536-4525-9c55-b031f4983a38" />
+```python
+from math import factorial
+
+rows = int(input("Enter the number of rows: "))
+
+for n in range(rows):
+    print(" " * (rows - n - 1), end="")
+    for k in range(n + 1):
+        val = factorial(n) // (factorial(k) * factorial(n - k))
+        print(val, end=" ")
+    print()
+```
 
 ## Sample Output
 
-<img width="361" height="204" alt="Screenshot 2026-12-10 104837" src="https://github.com/user-attachments/assets/7f89cc33-ef7c-44f5-a38b-29a5d9843f2b" />
-
+```text
+Enter the number of rows: 5
+    1 
+   1 1 
+  1 2 1 
+ 1 3 3 1 
+1 4 6 4 1 
+```
 
 ## Result
+The program generates and prints Pascal's Triangle for the user-specified number of rows.
 
-Thus, the Python program to generate Pascal's Triangle for the given number of rows was written and executed successfully, and the output was verified.

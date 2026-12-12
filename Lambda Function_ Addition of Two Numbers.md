@@ -12,11 +12,21 @@ To write a Python program that defines a **lambda function** which takes two arg
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="387" height="169" alt="Screenshot 2026-12-10 104320" src="https://github.com/user-attachments/assets/bad31337-0439-4b07-83b5-d2d9f1d10e1a" />
+```python
+num1 = int(input("Enter first integer: "))
+num2 = int(input("Enter second integer: "))
+
+f = lambda a, b: a + b
+print("Sum:", f(num1, num2))
+```
 
 ## Output
 
-<img width="265" height="107" alt="Screenshot 2026-12-10 104325" src="https://github.com/user-attachments/assets/1b7c035b-a72d-44c9-b40a-73367db0cf65" />
+```text
+Enter first integer: 12
+Enter second integer: 8
+Sum: 20
+```
 
 ## Result
-Thus, the Python program to define a lambda function that returns the sum of two numbers was written and executed successfully, and the output was verified.
+The program uses a lambda function to add two user-entered integers and prints the sum.

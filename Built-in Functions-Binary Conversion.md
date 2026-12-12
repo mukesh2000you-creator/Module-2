@@ -12,12 +12,16 @@ To write a Python program to convert the number **16** into its **binary represe
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="208" height="78" alt="Screenshot 2026-12-10 103858" src="https://github.com/user-attachments/assets/62186bff-e47b-44b6-9134-d6006c96673b" />
+```python
+a = 16
+print("Binary representation of", a, "is:", bin(a))
+```
 
 ## Output
 
-<img width="188" height="67" alt="Screenshot 2026-12-10 104051" src="https://github.com/user-attachments/assets/576a35dc-15f4-4f75-8865-9dd964789032" />
+```text
+Binary representation of 16 is: 0b10000
+```
 
 ## Result
-
-Thus, the Python program to convert the number 16 into its binary representation using built-in functions was written and executed successfully, and the output was verified.
+The program converts `16` to its binary representation `0b10000` using `bin()`.
