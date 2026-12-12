@@ -27,6 +27,9 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
+
 <img width="570" height="253" alt="Screenshot 2026-12-10 104828" src="https://github.com/user-attachments/assets/a69e105b-1536-4525-9c55-b031f4983a38" />
 
 ## Sample Output

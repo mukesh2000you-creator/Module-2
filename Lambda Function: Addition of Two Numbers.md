@@ -9,6 +9,8 @@ To write a Python program that defines a **lambda function** which takes two arg
 3. Call the function with the user inputs and print the result.
 
 ## 🧾 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
 
 <img width="387" height="169" alt="Screenshot 2026-12-10 104320" src="https://github.com/user-attachments/assets/bad31337-0439-4b07-83b5-d2d9f1d10e1a" />
 

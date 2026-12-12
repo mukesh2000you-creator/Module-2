@@ -11,6 +11,8 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
 
 <img width="316" height="166" alt="Screenshot 2026-12-10 104147" src="https://github.com/user-attachments/assets/4dffea6d-2b04-4530-9290-4b83cee073db" />
 
